@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhaskar Chauhan — Full Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:       #0A0E1A;
+    --surface:  #111827;
+    --border:   #1E2A3A;
+    --accent:   #3B82F6;
+    --accent2:  #06B6D4;
+    --text:     #E2E8F0;
+    --muted:    #64748B;
+    --tag-bg:   #1E2D45;
+    --tag-text: #93C5FD;
+    --green:    #10B981;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ── GRID BACKGROUND ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(59,130,246,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(59,130,246,0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 5%;
+    height: 64px;
+    background: rgba(10,14,26,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-logo {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    color: var(--accent);
+    letter-spacing: 0.05em;
+  }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--text); }
+
+  /* ── SECTIONS ── */
+  section { position: relative; z-index: 1; padding: 100px 5%; max-width: 1100px; margin: 0 auto; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex; flex-direction: column; justify-content: center;
+    padding-top: 120px; padding-bottom: 80px;
+    max-width: 1100px; margin: 0 auto; padding-left: 5%; padding-right: 5%;
+    position: relative; z-index: 1;
+  }
+  .hero-eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: inline-block;
+    width: 32px; height: 1px;
+    background: var(--accent);
+  }
+  h1 {
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin-bottom: 8px;
+  }
+  .name-accent {
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero-title {
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    color: var(--muted);
+    font-weight: 400;
+    margin-bottom: 32px;
+  }
+  .hero-title span { color: var(--green); font-weight: 600; }
+  .hero-summary {
+    max-width: 580px;
+    color: #94A3B8;
+    font-size: 1.05rem;
+    line-height: 1.75;
+    margin-bottom: 40px;
+  }
+  .hero-cta { display: flex; gap: 16px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px; font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s;
+    cursor: pointer; border: none;
+  }
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+  }
+  .btn-primary:hover { background: #2563EB; transform: translateY(-1px); }
+  .btn-outline {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* status dot */
+  .status-dot {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--green);
+    margin-bottom: 12px;
+  }
+  .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--green);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  h2 {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 48px;
+  }
+
+  /* ── EXPERIENCE ── */
+  .timeline { display: flex; flex-direction: column; gap: 32px; }
+  .exp-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 32px;
+    position: relative;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .exp-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+  .exp-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    border-radius: 12px 12px 0 0;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .exp-card:hover::before { opacity: 1; }
+  .exp-header {
+    display: flex; justify-content: space-between; align-items: flex-start;
+    flex-wrap: wrap; gap: 12px;
+    margin-bottom: 8px;
+  }
+  .exp-role { font-size: 1.15rem; font-weight: 700; }
+  .exp-period {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--muted);
+    background: var(--tag-bg);
+    padding: 4px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+  .exp-company {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+  .exp-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .exp-list li {
+    color: #94A3B8;
+    font-size: 0.92rem;
+    padding-left: 20px;
+    position: relative;
+    line-height: 1.65;
+  }
+  .exp-list li::before {
+    content: '▸';
+    position: absolute; left: 0;
+    color: var(--accent2);
+    font-size: 0.8rem;
+    top: 2px;
+  }
+
+  /* intern badge */
+  .intern-badge {
+    display: inline-block;
+    background: rgba(16,185,129,0.12);
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    border: 1px solid rgba(16,185,129,0.3);
+    margin-bottom: 6px;
+  }
+
+  /* ── SKILLS ── */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .skill-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    transition: border-color 0.2s;
+  }
+  .skill-card:hover { border-color: var(--accent); }
+  .skill-category {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--accent2);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .skill-category::before {
+    content: '';
+    display: inline-block;
+    width: 20px; height: 2px;
+    background: var(--accent2);
+  }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    background: var(--tag-bg);
+    color: var(--tag-text);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px 12px;
+    border-radius: 20px;
+    border: 1px solid rgba(59,130,246,0.15);
+  }
+
+  /* ── EDUCATION ── */
+  .edu-grid { display: flex; flex-direction: column; gap: 16px; }
+  .edu-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px 28px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 16px;
+    transition: border-color 0.2s;
+  }
+  .edu-card:hover { border-color: var(--accent); }
+  .edu-degree { font-size: 1rem; font-weight: 600; margin-bottom: 4px; }
+  .edu-school { color: var(--muted); font-size: 0.88rem; }
+  .edu-meta { text-align: right; }
+  .edu-score {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  .edu-year {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  /* ── CONTACT ── */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 48px;
+  }
+  .contact-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    display: flex; align-items: center; gap: 14px;
+    text-decoration: none;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .contact-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .contact-icon {
+    width: 40px; height: 40px;
+    border-radius: 10px;
+    background: var(--tag-bg);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .contact-label { font-size: 11px; color: var(--muted); font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; }
+  .contact-value { font-size: 13px; color: var(--text); font-weight: 500; word-break: break-all; }
+
+  /* ── FOOTER ── */
+  footer {
+    position: relative; z-index: 1;
+    border-top: 1px solid var(--border);
+    padding: 32px 5%;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  /* ── DIVIDER ── */
+  .divider { border: none; border-top: 1px solid var(--border); max-width: 1100px; margin: 0 auto; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 640px) {
+    nav .nav-links { display: none; }
+    .edu-meta { text-align: left; }
+  }
+
+  /* ── FADE IN ── */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-logo">bc.dev</span>
+  <ul class="nav-links">
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="status-dot"><span class="dot"></span>Available for opportunities</div>
+  <div class="hero-eyebrow">Full Stack Developer · Pune, Maharashtra</div>
+  <h1>
+    <span class="name-accent">Bhaskar</span><br>Chauhan
+  </h1>
+  <p class="hero-title">Junior Software Engineer at <span>Audilytics Solutions</span></p>
+  <p class="hero-summary">
+    Building scalable microservices and intuitive interfaces. Passionate about clean architecture, real-time systems, and bridging complex backends with seamless user experiences.
+  </p>
+  <div class="hero-cta">
+    <a href="mailto:chauhanbhaskar51@gmail.com" class="btn btn-primary">✉ Get in touch</a>
+    <a href="https://www.linkedin.com/in/bhaskar-chauhan-242498259/" target="_blank" class="btn btn-outline">LinkedIn →</a>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- EXPERIENCE -->
+<section id="experience" class="fade-in">
+  <div class="section-label">// work history</div>
+  <h2>Experience</h2>
+  <div class="timeline">
+
+    <div class="exp-card">
+      <div class="exp-header">
+        <div class="exp-role">Full Stack Developer</div>
+        <div class="exp-period">Sep 2023 — Present</div>
+      </div>
+      <div class="exp-company">Audilytics Solutions Pvt. Ltd., Mumbai</div>
+      <ul class="exp-list">
+        <li>Designed and implemented a scalable microservices architecture spanning User, Workflow, Area, Audit, Report, Message, Discovery Server, API Gateway, and Authentication services.</li>
+        <li>Created and managed multiple RBAC roles — super_admin, auditor, auditee, and admin — to streamline access control and permissions.</li>
+        <li>Developed robust backend APIs and integrated them with the frontend for a seamless end-to-end user experience.</li>
+        <li>Implemented Spring Security and JWT token authentication to harden application security.</li>
+        <li>Built a real-time message service using Apache Kafka and WebSocket to push event-driven notifications to users.</li>
+        <li>Created an inbuilt chat system for users powered by Kafka and WebSocket.</li>
+        <li>Containerised every service with Docker and authored <code>docker-compose.yml</code> for orchestration.</li>
+        <li>Integrated Google Charts for advanced data visualization across various generated reports.</li>
+        <li>Built an Android audit management app using React Native.</li>
+      </ul>
+    </div>
+
+    <div class="exp-card">
+      <div class="intern-badge">Internship</div>
+      <div class="exp-header">
+        <div class="exp-role">Full Stack Intern</div>
+        <div class="exp-period">May 2023 — Aug 2023</div>
+      </div>
+      <div class="exp-company">Audilytics Solutions Pvt. Ltd., Mumbai</div>
+      <ul class="exp-list">
+        <li>Gained hands-on experience with Java, Spring Boot, Microservices, React.js, HTML, CSS, and JavaScript. Explored design patterns in depth.</li>
+        <li>Built a proof-of-concept Audit Management System on a microservices architecture.</li>
+        <li>Created a bulk data upload feature supporting CSV and Excel files.</li>
+        <li>Developed a simple end-to-end e-commerce project.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- SKILLS -->
+<section id="skills" class="fade-in">
+  <div class="section-label">// tech stack</div>
+  <h2>Skills</h2>
+  <div class="skills-grid">
+
+    <div class="skill-card">
+      <div class="skill-category">Backend</div>
+      <div class="skill-tags">
+        <span class="tag">Java / J2EE</span>
+        <span class="tag">Spring Boot</span>
+        <span class="tag">Spring Security</span>
+        <span class="tag">Hibernate / JPA</span>
+        <span class="tag">REST APIs</span>
+        <span class="tag">Microservices</span>
+        <span class="tag">JWT</span>
+        <span class="tag">Keycloak</span>
+        <span class="tag">Swagger / OpenAPI</span>
+        <span class="tag">Maven</span>
+        <span class="tag">Gradle</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-category">Messaging & Architecture</div>
+      <div class="skill-tags">
+        <span class="tag">Apache Kafka</span>
+        <span class="tag">WebSocket</span>
+        <span class="tag">Event-Driven Architecture</span>
+        <span class="tag">API Gateway</span>
+        <span class="tag">Service Discovery</span>
+        <span class="tag">Distributed Systems</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-category">Frontend</div>
+      <div class="skill-tags">
+        <span class="tag">React.js</span>
+        <span class="tag">Redux</span>
+        <span class="tag">React Hooks</span>
+        <span class="tag">HOC</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">Bootstrap</span>
+        <span class="tag">Material UI</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-category">Mobile & Databases</div>
+      <div class="skill-tags">
+        <span class="tag">React Native</span>
+        <span class="tag">MySQL 8</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">Redis</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-category">DevOps & Tools</div>
+      <div class="skill-tags">
+        <span class="tag">Docker</span>
+        <span class="tag">docker-compose</span>
+        <span class="tag">Postman</span>
+        <span class="tag">IntelliJ</span>
+        <span class="tag">Eclipse</span>
+        <span class="tag">Linux</span>
+        <span class="tag">Apache Tomcat 9</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-category">Soft Skills</div>
+      <div class="skill-tags">
+        <span class="tag">Team Mentoring</span>
+        <span class="tag">Agile / Scrum</span>
+        <span class="tag">Cross-culture teams</span>
+        <span class="tag">SDLC</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- EDUCATION -->
+<section id="education" class="fade-in">
+  <div class="section-label">// academic background</div>
+  <h2>Education</h2>
+  <div class="edu-grid">
+
+    <div class="edu-card">
+      <div>
+        <div class="edu-degree">Bachelor of Computer Science</div>
+        <div class="edu-school">Maharashtra Institute of Technology – World Peace University</div>
+      </div>
+      <div class="edu-meta">
+        <div class="edu-score">CGPA 8.81</div>
+        <div class="edu-year">Jul 2017 — Oct 2020</div>
+      </div>
+    </div>
+
+    <div class="edu-card">
+      <div>
+        <div class="edu-degree">HSC (Higher Secondary)</div>
+        <div class="edu-school">Abhinav Education Society</div>
+      </div>
+      <div class="edu-meta">
+        <div class="edu-score">60%</div>
+        <div class="edu-year">Feb 2017</div>
+      </div>
+    </div>
+
+    <div class="edu-card">
+      <div>
+        <div class="edu-degree">SSC (Secondary)</div>
+        <div class="edu-school">Priyadarshani English School</div>
+      </div>
+      <div class="edu-meta">
+        <div class="edu-score">72%</div>
+        <div class="edu-year">Mar 2015</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- CONTACT -->
+<section id="contact" class="fade-in">
+  <div class="section-label">// reach out</div>
+  <h2>Contact</h2>
+  <div class="contact-grid">
+    <a class="contact-card" href="mailto:chauhanbhaskar51@gmail.com">
+      <div class="contact-icon">✉</div>
+      <div>
+        <div class="contact-label">Email</div>
+        <div class="contact-value">chauhanbhaskar51@gmail.com</div>
+      </div>
+    </a>
+    <a class="contact-card" href="tel:+917620264927">
+      <div class="contact-icon">📞</div>
+      <div>
+        <div class="contact-label">Phone</div>
+        <div class="contact-value">+91 7620264927</div>
+      </div>
+    </a>
+    <a class="contact-card" href="https://www.linkedin.com/in/bhaskar-chauhan-242498259/" target="_blank">
+      <div class="contact-icon">🔗</div>
+      <div>
+        <div class="contact-label">LinkedIn</div>
+        <div class="contact-value">bhaskar-chauhan-242498259</div>
+      </div>
+    </a>
+    <div class="contact-card" style="cursor:default;">
+      <div class="contact-icon">📍</div>
+      <div>
+        <div class="contact-label">Location</div>
+        <div class="contact-value">Ambegaon, Pune 411046, Maharashtra</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>Built from resume · Bhaskar Chauhan · 2024</span>
+</footer>
+
+<script>
+  // Fade-in on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
