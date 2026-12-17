@@ -3,17 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3c6a52" />
   <title>Bhaskar Chauhan | Python Full Stack Developer</title>
   <meta name="description" content="Bhaskar Chauhan: Python Full Stack Developer experienced in Django, React.js, Spring Boot microservices, Kafka, PostgreSQL, Redis, and Docker." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../css/style.css" />
 
-  <!-- =========================================================
-       Bhaskar's own styles: prefixed with bc- so nothing
-       leaks into the shared Students Portal stylesheet.
-       ========================================================= -->
+  <style>
+/* Standalone portfolio theme. */
+:root{--bg:#f7f8f6;--surface:#fff;--surface-2:#eef2ee;--text:#202722;--muted:#68736b;--border:#dfe6df;--tone:#3c6a52;--tone-soft:#e1ede5;--tone-deep:#254635;--shadow-sm:0 5px 18px rgba(24,42,31,.07);--shadow:0 18px 55px rgba(24,42,31,.10);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}body,button{font-family:Inter,"Plus Jakarta Sans",system-ui,sans-serif}a{color:inherit;text-decoration:none}button{color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #8db99b;outline-offset:3px}svg{display:block;max-width:100%}.container{width:min(1160px,calc(100% - 44px));margin-inline:auto}main.container{padding-bottom:30px}section{scroll-margin-top:90px}h1,h2,h3,p{margin-top:0}h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.12;margin-bottom:14px}h3{line-height:1.25}em{color:var(--tone);font-style:normal}ul{padding-left:1.2rem}
+.navbar{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}.navbar>.container,.navbar .container{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:1.08rem;letter-spacing:-.04em}.logo em{font-family:Fraunces,Georgia,serif;font-weight:500}.logo-mark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--tone);color:#fff}.menu-btn{display:none;border:1px solid var(--border);background:#fff;border-radius:10px;padding:8px 12px;font-size:1.25rem;cursor:pointer}.nav-links{display:flex;align-items:center;gap:10px;list-style:none;margin:0;padding:0}.nav-links>li{position:relative}.nav-links a,.dropdown-toggle{display:flex;align-items:center;gap:8px;padding:10px 14px;border:0;border-radius:10px;background:transparent;color:var(--muted);font-weight:600;font-size:.92rem;cursor:pointer}.nav-links a:hover,.dropdown-toggle:hover,.dropdown-toggle.active{background:var(--tone-soft);color:var(--tone-deep)}.caret{width:12px;height:12px}.dropdown-menu{position:absolute;right:0;top:calc(100% + 10px);width:260px;padding:10px;margin:0;list-style:none;background:#fff;border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);display:none}.dropdown.open .dropdown-menu{display:block}.menu-label{padding:7px 10px;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.1em}.dropdown-menu a{display:flex;gap:11px;align-items:center;padding:9px;border-radius:10px}.avatar{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:var(--tone-soft);color:var(--tone);font-weight:800}.dropdown-menu .name,.dropdown-menu .sub{display:block}.dropdown-menu .name{font-weight:700;color:var(--text)}.dropdown-menu .sub{font-size:.72rem;color:var(--muted)}
+.back{display:inline-flex;color:var(--tone);font-weight:700;font-size:.88rem}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;border-radius:12px;background:var(--tone);color:#fff;font-weight:700;border:1px solid var(--tone);transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm)}.btn-ghost{background:transparent;color:var(--text);border-color:var(--border)}.bc-btn-tone{background:var(--tone);color:#fff}.arrow{font-size:1.1em}.eyebrow{display:inline-block;color:var(--tone);font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.14em;margin-bottom:12px}
+.bc-section{padding:88px 0;border-bottom:1px solid var(--border)}.bc-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}.bc-head>p{max-width:430px;color:var(--muted);margin-bottom:5px}.bc-about{display:grid;grid-template-columns:.55fr 1.45fr;gap:55px}.bc-statement{font-family:Fraunces,Georgia,serif;font-size:clamp(1.6rem,3vw,2.35rem);line-height:1.35;letter-spacing:-.025em}.bc-summary-full{max-width:850px;color:var(--muted)}.bc-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:30px}.bc-pillar,.bc-ams-card,.bc-project,.bc-skill,.bc-dj-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow-sm)}.bc-pillar{padding:22px}.bc-pillar .ico{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:var(--tone-soft);color:var(--tone);margin-bottom:16px}.bc-pillar .ico svg{width:22px;height:22px}.bc-pillar h3{font-size:1rem}.bc-pillar p{color:var(--muted);font-size:.9rem;margin:0}
+.bc-hero{position:relative;padding:34px 0 68px;overflow:hidden}.bc-hero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:52px;align-items:center;margin-top:38px}.bc-hero-top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.bc-jump-nav{display:flex;flex-wrap:wrap;gap:5px}.bc-jump-nav a{font-size:.82rem;color:var(--muted);padding:6px 11px;border-radius:30px}.bc-jump-nav a:hover{background:var(--tone-soft);color:var(--tone)}.bc-status{display:inline-flex;align-items:center;gap:10px;padding:7px 13px;border:1px solid var(--border);border-radius:30px;background:#fff;color:var(--muted);font-size:.82rem;box-shadow:var(--shadow-sm)}.bc-status b{color:var(--text)}.bc-pulse{width:8px;height:8px;border-radius:50%;background:var(--tone)}.bc-name{font-size:clamp(3.1rem,7vw,5.8rem);font-weight:800;line-height:.98;letter-spacing:-.06em;margin:24px 0}.bc-name em{display:block;color:var(--tone)}.bc-tagline{max-width:570px;color:var(--muted);font-size:1.08rem}.bc-tagline strong{color:var(--text)}.bc-meta-pills,.bc-hero-actions,.bc-socials{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.bc-meta-pills{margin:20px 0 26px}.bc-meta-pill{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border:1px solid var(--border);border-radius:30px;background:#fff;color:var(--muted);font-size:.82rem}.bc-meta-pill svg{width:15px;height:15px;color:var(--tone)}.bc-socials{margin-left:4px}.bc-icon-btn{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--border);border-radius:50%;background:#fff}.bc-icon-btn svg{width:17px;height:17px}.bc-code-wrap{position:relative;padding:14px 0 28px}.bc-code{overflow:hidden;background:#17221c;color:#e8f0e9;border:1px solid #26372c;border-radius:18px;box-shadow:0 24px 60px rgba(18,34,24,.2)}.bc-code-bar{display:flex;align-items:center;gap:7px;padding:13px 15px;border-bottom:1px solid #344238;background:#202e25}.bc-code-bar>i{width:9px;height:9px;border-radius:50%;background:#75877a}.bc-code-tabs{display:flex;gap:5px;margin-left:12px}.bc-code-tab,.bc-dj-tab{border:0;border-radius:7px;padding:6px 9px;background:transparent;color:#aab8ad;font-size:.74rem;cursor:pointer}.bc-code-tab.active,.bc-dj-tab.active{background:#34483a;color:#fff}.bc-lang{margin-left:auto;color:#aab8ad;font-size:.7rem}.bc-code pre{overflow:auto;margin:0;padding:22px 18px;font: .77rem/1.9 "JetBrains Mono",monospace}.ln{display:block;white-space:pre}.k{color:#d9a8f2}.c{color:#90c7f1}.s{color:#b6d99c}.f{color:#e8c68e}.cm{color:#8a9c8f}.bc-code-panel{display:none}.bc-code-panel.active{display:block}.bc-caret{display:inline-block;width:7px;height:15px;background:#9cc6a7;vertical-align:middle;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}.bc-float{position:absolute;display:flex;align-items:center;gap:10px;padding:11px 14px;background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow)}.bc-float.one{left:-24px;bottom:0}.bc-float.two{right:-18px;top:2px}.bc-float .dot{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--tone-soft);color:var(--tone);font-weight:800}.bc-float b,.bc-float small{display:block}.bc-float b{font-size:.77rem}.bc-float small{font-size:.68rem;color:var(--muted)}.bc-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:62px}.bc-stat{padding:20px;border:1px solid var(--border);border-radius:16px;background:rgba(255,255,255,.75)}.bc-stat strong{display:block;font-size:2rem;line-height:1.2;color:var(--tone);letter-spacing:-.05em}.bc-stat>span{font-size:.82rem;color:var(--muted)}
+.bc-marquee{overflow:hidden;background:var(--tone-deep);color:#e5efe7;padding:14px 0}.bc-marquee-track{display:flex;gap:32px;width:max-content;animation:marquee 38s linear infinite}.bc-marquee-track span{font:500 .8rem "JetBrains Mono",monospace;white-space:nowrap}@keyframes marquee{to{transform:translateX(-50%)}}
+.bc-exp-tabs,.bc-filters,.bc-dj-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}.bc-exp-tab,.bc-filter-btn{padding:9px 14px;border:1px solid var(--border);border-radius:30px;background:#fff;color:var(--muted);font-size:.82rem;font-weight:700;cursor:pointer}.bc-exp-tab.active,.bc-filter-btn.active{background:var(--tone);border-color:var(--tone);color:#fff}.bc-jobs{display:grid;gap:16px}.bc-job{display:grid;grid-template-columns:250px 1fr;gap:28px;padding:28px;background:#fff;border:1px solid var(--border);border-radius:var(--radius)}.bc-job-side{border-right:1px solid var(--border);padding-right:22px}.bc-mono,.bc-project-num{font:700 1rem "JetBrains Mono",monospace;color:var(--tone)}.bc-job-side h3{margin:12px 0 5px;font-size:1.05rem}.bc-job-side .loc,.bc-job-side .date{display:block;color:var(--muted);font-size:.78rem}.bc-job-side .date{margin-top:12px;font-weight:700;letter-spacing:.06em}.bc-job-main .role{font-size:1.25rem;font-weight:800;margin-bottom:12px}.bc-job-list{color:var(--muted);font-size:.9rem}.bc-job-list li{margin:0 0 9px}.bc-areas,.bc-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:18px}.bc-tag,.bc-badge{display:inline-flex;padding:5px 10px;border-radius:30px;background:var(--surface-2);color:var(--muted);font-size:.72rem;font-weight:700}.bc-tag.accent{background:var(--tone-soft);color:var(--tone)}
+.bc-projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.bc-project{overflow:hidden}.bc-project-body{padding:24px}.bc-project h3{margin:8px 0}.bc-project p{color:var(--muted);font-size:.9rem}.bc-project-meta{display:flex;flex-wrap:wrap;gap:7px;color:var(--muted);font-size:.78rem}.bc-project[hidden],.bc-job[hidden]{display:none!important}
+.bc-bento{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.bc-skill{padding:20px}.bc-skill-top{display:flex;justify-content:space-between;gap:12px;font-weight:700}.bc-skill p{font-size:.82rem;color:var(--muted)}.bc-big-skill{font-size:1.15rem;font-weight:800;color:var(--tone)}.bc-timeline{position:relative;margin-left:8px;padding-left:26px;border-left:2px solid var(--border)}.bc-tl-item{position:relative;padding:0 0 28px}.bc-tl-dot{position:absolute;left:-34px;top:5px;width:14px;height:14px;border:3px solid var(--bg);border-radius:50%;background:var(--tone)}.bc-tl-date{font-size:.78rem;color:var(--muted);font-weight:700}.bc-tl-item h3{margin:5px 0}
+.bc-ams-card{padding:24px}.bc-ams-head{display:flex;justify-content:space-between;gap:18px;align-items:center}.bc-ams-live{color:var(--tone);font-size:.8rem;font-weight:800}.bc-bars{display:grid;gap:15px;margin-top:22px}.bc-bar-row{display:grid;grid-template-columns:150px 1fr 44px;gap:12px;align-items:center;font-size:.82rem}.bc-bar-track{height:9px;background:var(--surface-2);border-radius:20px;overflow:hidden}.bc-bar-fill{height:100%;width:0;background:linear-gradient(90deg,var(--tone),#8ab79a);border-radius:20px;transition:width 1.1s ease}.bc-ingest-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.bc-ingest-step{padding:16px;border:1px solid var(--border);border-radius:14px;background:#fff}.bc-ingest-step .feature{font-weight:800}.bc-ingest-file{font: .78rem "JetBrains Mono",monospace;color:var(--muted)}.bc-dj-card{overflow:hidden}.bc-dj-bar{display:flex;align-items:center;gap:8px;padding:10px;background:#202e25}.bc-dj-body{padding:20px}.bc-dj-pane{display:none}.bc-dj-pane.active{display:block}.bc-preview{padding:16px;border-radius:12px;background:#17221c;color:#e8f0e9;overflow:auto}.bc-audit-tasks{display:grid;gap:9px}.bc-audit-task{display:flex;align-items:center;gap:10px;padding:12px;border:1px solid var(--border);border-radius:12px;background:#fff;cursor:pointer}.bc-audit-task.done{background:var(--tone-soft);color:var(--tone-deep)}.bc-copy-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.bc-copy,.bc-copy-pill{padding:8px 12px;border:1px solid var(--border);border-radius:9px;background:#fff;cursor:pointer;font-size:.8rem}.bc-copy:hover,.bc-copy-pill:hover{border-color:var(--tone);color:var(--tone)}
+.bc-contact{padding:70px 0}.bc-contact-links{display:flex;gap:12px;flex-wrap:wrap}.bc-phone{max-width:300px;margin:auto;border:8px solid #202b23;border-radius:34px;padding:14px;background:#fff;box-shadow:var(--shadow)}.bc-phone-head{font-weight:800}.bc-phone-notch{width:80px;height:6px;background:#202b23;border-radius:8px;margin:-5px auto 15px}.bc-phone-body{padding:12px}.bc-jwt-pill{display:inline-flex;padding:5px 10px;background:var(--tone-soft);color:var(--tone);border-radius:30px;font-size:.75rem}.bc-svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.bc-svc{padding:16px;border:1px solid var(--border);border-radius:14px;background:#fff}.bc-svc h3{font-size:.9rem}.bc-svc p{font-size:.8rem;color:var(--muted)}.bc-bullets{color:var(--muted)}
+footer{padding:28px 0;border-top:1px solid var(--border);color:var(--muted);font-size:.82rem}.bc-top{position:fixed;right:22px;bottom:22px;z-index:50;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:var(--tone);color:#fff;box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(8px);transition:.2s}.bc-top.visible{opacity:1;pointer-events:auto;transform:none}.bc-top svg{width:20px;height:20px}.bc-js .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.bc-js .reveal.bc-visible{opacity:1;transform:none}.d1{transition-delay:.1s!important}.d2{transition-delay:.2s!important}.d3{transition-delay:.3s!important}.bc-spot{--spot-x:50%;--spot-y:50%}.bc-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--tone),#86b99a);z-index:200}.bc-js .bc-code-panel:not(.active),.bc-js .bc-dj-pane:not(.active){display:none}.bc-js .bc-bar-fill{width:var(--bar-width,0)}
+@media(max-width:900px){.bc-hero-grid{grid-template-columns:1fr;gap:25px}.bc-code-wrap{max-width:680px;width:100%;margin:auto}.bc-about{grid-template-columns:1fr;gap:18px}.bc-pillars{grid-template-columns:1fr 1fr}.bc-job{grid-template-columns:190px 1fr}.bc-bento,.bc-svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.container{width:min(100% - 30px,1160px)}.navbar .container{min-height:64px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:64px;left:0;right:0;padding:14px 18px 20px;background:#fff;border-bottom:1px solid var(--border);align-items:stretch;flex-direction:column}.nav-links.open{display:flex}.nav-links>li{width:100%}.nav-links a,.dropdown-toggle{width:100%;justify-content:space-between}.dropdown-menu{position:static;width:100%;box-shadow:none;margin-top:5px}.bc-hero{padding-top:24px}.bc-hero-top{align-items:flex-start}.bc-jump-nav{width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:5px}.bc-jump-nav a{white-space:nowrap}.bc-name{font-size:clamp(2.9rem,15vw,4.6rem)}.bc-stats{grid-template-columns:repeat(2,1fr);margin-top:40px}.bc-float.one{left:-5px}.bc-float.two{right:-5px}.bc-section{padding:62px 0}.bc-head{display:block}.bc-head>p{margin-top:14px}.bc-pillars,.bc-projects,.bc-bento,.bc-svc-grid,.bc-ingest-steps{grid-template-columns:1fr}.bc-job{grid-template-columns:1fr;padding:20px;gap:15px}.bc-job-side{border-right:0;border-bottom:1px solid var(--border);padding:0 0 15px}.bc-bar-row{grid-template-columns:100px 1fr 34px;gap:8px}.bc-code pre{font-size:.68rem;padding:16px 12px}.bc-lang{display:none}.bc-float{padding:8px 10px}.bc-float b{font-size:.68rem}.bc-float small{font-size:.6rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.bc-js .reveal{opacity:1;transform:none}}
+
+  </style>
+
+  <!-- Portfolio-specific styling -->
   <style>
     .t-bhaskar {
       --tone: #3c6a52;
@@ -1076,34 +1094,77 @@
       .bc-copy { margin: 6px 0 0; }
       .bc-float { display: none; }
     }
+
+    /* Functional and responsive enhancements */
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body.t-bhaskar { overflow-x: hidden; }
+    .t-bhaskar :focus-visible { outline: 3px solid rgba(60,106,82,.55); outline-offset: 3px; }
+    .bc-progress { pointer-events: none; }
+    .bc-code-panel[hidden], .bc-dj-pane[hidden], .bc-job[hidden], .bc-project[hidden] { display: none !important; }
+    .t-bhaskar.bc-js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s cubic-bezier(.2,.7,.2,1); }
+    .t-bhaskar.bc-js .reveal.bc-visible { opacity: 1; transform: none; }
+    .t-bhaskar.bc-js .reveal.d1 { transition-delay: .08s; }
+    .t-bhaskar.bc-js .reveal.d2 { transition-delay: .16s; }
+    .t-bhaskar.bc-js .reveal.d3 { transition-delay: .24s; }
+    .bc-audit-task[aria-pressed="true"] { background: var(--tone-soft); border-color: var(--tone); }
+    .bc-audit-task:focus-visible { outline: 2px solid var(--tone); outline-offset: 2px; }
+    .bc-copy { min-width: 84px; }
+    @media (max-width: 760px) {
+      .bc-hero { padding-top: 24px; }
+      .bc-hero-top { align-items: flex-start; }
+      .bc-jump-nav { width: 100%; gap: 4px; }
+      .bc-jump-nav a { padding: 6px 9px; font-size: .78rem; }
+      .bc-name { font-size: clamp(2.8rem, 14vw, 4.6rem); }
+      .bc-code { transform: none; }
+      .bc-code pre { padding: 16px; font-size: .72rem; }
+      .bc-stat { padding: 20px 16px; }
+      .bc-stat strong { font-size: 1.9rem; }
+      .bc-job-main { padding: 26px 22px; }
+      .bc-job-side { padding: 26px 22px; }
+      .bc-exp-tab { padding: 8px 13px; }
+    }
+    @media (max-width: 480px) {
+      .bc-hero-actions { align-items: flex-start; }
+      .bc-socials { width: 100%; margin: 4px 0 0; }
+      .bc-stat > span { font-size: .78rem; }
+      .bc-project-body { padding: 24px 18px; }
+      .bc-preview { min-height: 250px; padding: 18px; }
+      .bc-skill { padding: 20px; }
+      .bc-contact-links a { justify-content: center; }
+      .bc-top { right: 16px; bottom: 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .t-bhaskar.bc-js .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .bc-pulse::after, .bc-float, .bc-marquee-track { animation: none !important; }
+    }
+
+    .navbar .dropdown.open > .dropdown-menu { display: block; visibility: visible; opacity: 1; }
+    @media (max-width: 760px) {
+      .navbar .nav-links { display: none; }
+      .navbar .nav-links.open { display: flex; flex-direction: column; }
+      .navbar .dropdown.open > .dropdown-menu { position: static; display: block; width: 100%; box-shadow: none; }
+      .navbar .menu-btn { display: inline-flex; align-items: center; justify-content: center; }
+    }
   </style>
 </head>
 <body class="t-bhaskar">
 
   <div class="bc-progress" aria-hidden="true"></div>
 
-  <!-- =================== Navbar (shared — do not change) =================== -->
-  <nav class="navbar">
+  <!-- =================== Portfolio navigation =================== -->
+  <nav class="navbar" aria-label="Main navigation">
     <div class="container">
-      <a href="../index.html" class="logo"><span class="logo-mark">S</span>Students <em>Portal</em></a>
-
-      <button type="button" class="menu-btn" aria-label="Open menu">&#9776;</button>
-
+      <a href="#top" class="logo" aria-label="Bhaskar Chauhan home"><span class="logo-mark">B</span>Bhaskar <em>Chauhan</em></a>
+      <button type="button" class="menu-btn" aria-label="Open navigation menu" aria-expanded="false">&#9776;</button>
       <ul class="nav-links">
-        <li><a href="../index.html">Home</a></li>
-        <li class="dropdown">
-          <button type="button" class="dropdown-toggle active" aria-expanded="false">
-            Students
-            <svg class="caret" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 3.5l3 3 3-3"/></svg>
-          </button>
-          <ul class="dropdown-menu">
-            <li class="menu-label">The team</li>
-            <li><a href="vijay.html" class="t-vijay"><span class="avatar">V</span><span><span class="name">Vijay</span><span class="sub">branch: vijay</span></span></a></li>
-            <li><a href="swapnakala.html" class="t-swapnakala"><span class="avatar">S</span><span><span class="name">Swapnakala</span><span class="sub">branch: swapnakala</span></span></a></li>
-            <li><a href="bhaskar.html" class="t-bhaskar"><span class="avatar">B</span><span><span class="name">Bhaskar</span><span class="sub">branch: bhaskar</span></span></a></li>
-            <li><a href="chandu.html" class="t-chandu"><span class="avatar">C</span><span><span class="name">Chandu</span><span class="sub">branch: chandu</span></span></a></li>
-          </ul>
-        </li>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#work">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
   </nav>
@@ -1112,7 +1173,7 @@
   <header class="bc-hero" id="top">
     <div class="container">
       <div class="bc-hero-top">
-        <a href="../index.html#students" class="back" style="margin-bottom:0;">&larr; All students</a>
+        <span class="eyebrow">Personal Portfolio</span>
         <nav class="bc-jump-nav" aria-label="Portfolio sections">
           <a href="#about">About</a>
           <a href="#experience">Experience</a>
@@ -1723,8 +1784,8 @@
 
   <footer>
     <div class="container">
-      <span>&copy; <span id="year"></span> Bhaskar Chauhan &middot; Students Portal</span>
-      <a href="../index.html">Back to home</a>
+      <span>&copy; <span id="year"></span> Bhaskar Chauhan &middot; Personal Portfolio</span>
+      <a href="#top">Back to home</a>
     </div>
   </footer>
 
@@ -1732,155 +1793,253 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
   </a>
 
-  <script src="../js/main.js"></script>
 
   <!-- ===== Bhaskar's interactive scripts ===== -->
   <script>
     (() => {
-      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      "use strict";
+      const body = document.body;
+      body.classList.add("bc-js");
+      const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
+      const $ = (selector, root = document) => root.querySelector(selector);
+      const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+      const setActive = (items, active) => items.forEach(item => item.classList.toggle("active", item === active));
 
-      // Scroll progress bar & Back-to-top button
-      const progressBar = document.querySelector(".bc-progress");
-      const topBtn = document.querySelector(".bc-top");
-      const onScroll = () => {
-        const doc = document.documentElement;
-        const max = doc.scrollHeight - doc.clientHeight;
-        if (progressBar && max > 0) {
-          progressBar.style.width = `${Math.min(100, (window.scrollY / max) * 100)}%`;
+      // Footer year
+      const year = $("#year");
+      if (year) year.textContent = new Date().getFullYear();
+
+      // Mobile navigation and dropdown
+      const menuBtn = $(".menu-btn"), navLinks = $(".nav-links");
+      const dropdown = $(".navbar .dropdown"), dropdownBtn = $(".dropdown-toggle");
+      const closeMenu = () => {
+        navLinks?.classList.remove("open");
+        menuBtn?.setAttribute("aria-expanded", "false");
+        menuBtn?.setAttribute("aria-label", "Open menu");
+      };
+      menuBtn?.addEventListener("click", () => {
+        const open = !navLinks?.classList.contains("open");
+        navLinks?.classList.toggle("open", open);
+        menuBtn.setAttribute("aria-expanded", String(open));
+        menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      });
+      dropdownBtn?.addEventListener("click", event => {
+        event.preventDefault();
+        const open = !dropdown?.classList.contains("open");
+        dropdown?.classList.toggle("open", open);
+        dropdownBtn.setAttribute("aria-expanded", String(open));
+      });
+      document.addEventListener("click", event => {
+        if (dropdown && !dropdown.contains(event.target)) {
+          dropdown.classList.remove("open");
+          dropdownBtn?.setAttribute("aria-expanded", "false");
         }
-        topBtn?.classList.toggle("show", window.scrollY > 650);
-      };
-      onScroll();
-      window.addEventListener("scroll", onScroll, { passive: true });
+        if (navLinks && menuBtn && !navLinks.contains(event.target) && !menuBtn.contains(event.target)) closeMenu();
+      });
+      document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+          dropdown?.classList.remove("open");
+          dropdownBtn?.setAttribute("aria-expanded", "false");
+          closeMenu();
+        }
+      });
+      $$(".nav-links a, .bc-jump-nav a").forEach(link => link.addEventListener("click", () => {
+        closeMenu();
+        if (link.closest(".dropdown-menu")) {
+          dropdown?.classList.remove("open");
+          dropdownBtn?.setAttribute("aria-expanded", "false");
+        }
+      }));
 
-      // Hero code window tab switcher (bhaskar.py / platform.yml)
-      const codeTabs = document.querySelectorAll("[data-code-tab]");
-      const codePanels = document.querySelectorAll("[data-code-panel]");
-      const codeLang = document.getElementById("bc-code-lang");
-      codeTabs.forEach((tab) => {
+      // Scroll progress and back to top
+      const progress = $(".bc-progress"), topBtn = $(".bc-top");
+      let scrollPending = false;
+      const updateScroll = () => {
+        const root = document.documentElement, max = root.scrollHeight - root.clientHeight;
+        if (progress) progress.style.width = `${max > 0 ? Math.min(100, window.scrollY / max * 100) : 0}%`;
+        topBtn?.classList.toggle("show", window.scrollY > 500);
+        scrollPending = false;
+      };
+      window.addEventListener("scroll", () => {
+        if (!scrollPending) { scrollPending = true; requestAnimationFrame(updateScroll); }
+      }, { passive: true });
+      updateScroll();
+      topBtn?.addEventListener("click", event => {
+        event.preventDefault();
+        window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+      });
+
+      // Scroll reveal with graceful fallback
+      const revealItems = $$(".reveal");
+      if ("IntersectionObserver" in window && !reduceMotion) {
+        const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("bc-visible");
+            observer.unobserve(entry.target);
+          }
+        }), { threshold: .12, rootMargin: "0px 0px -35px 0px" });
+        revealItems.forEach(item => observer.observe(item));
+      } else revealItems.forEach(item => item.classList.add("bc-visible"));
+
+      // Hero code tabs
+      const codeTabs = $$("[data-code-tab]"), codePanels = $$("[data-code-panel]");
+      const codeLang = $("#bc-code-lang");
+      codeTabs.forEach(tab => {
+        tab.setAttribute("role", "tab");
+        tab.setAttribute("aria-selected", String(tab.classList.contains("active")));
+        tab.setAttribute("tabindex", tab.classList.contains("active") ? "0" : "-1");
         tab.addEventListener("click", () => {
-          const target = tab.dataset.codeTab;
-          codeTabs.forEach((t) => {
+          const key = tab.dataset.codeTab;
+          setActive(codeTabs, tab);
+          codeTabs.forEach(t => {
             const active = t === tab;
-            t.classList.toggle("active", active);
             t.setAttribute("aria-selected", String(active));
+            t.setAttribute("tabindex", active ? "0" : "-1");
           });
-          codePanels.forEach((p) => p.classList.toggle("active", p.dataset.codePanel === target));
-          if (codeLang) codeLang.textContent = target === "py" ? "Python / Django" : "Microservices YAML";
-        });
-      });
-
-      // Count-up numbers in stats bar (supports integer and decimal CGPA)
-      const counters = document.querySelectorAll("[data-count]");
-      const formatCount = (val, decimals, pad) => {
-        if (decimals > 0) return val.toFixed(decimals);
-        return pad ? String(Math.round(val)).padStart(2, "0") : String(Math.round(val));
-      };
-      const countIO = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          const el = entry.target;
-          const end = parseFloat(el.dataset.count);
-          const decimals = parseInt(el.dataset.decimals || "0", 10);
-          const pad = decimals === 0 && end < 10;
-          if (reduce) {
-            el.textContent = formatCount(end, decimals, pad);
-            countIO.unobserve(el);
-            return;
-          }
-          const start = performance.now();
-          const tick = (now) => {
-            const p = Math.min((now - start) / 1400, 1);
-            const eased = 1 - Math.pow(1 - p, 3);
-            el.textContent = formatCount(end * eased, decimals, pad);
-            if (p < 1) requestAnimationFrame(tick);
-          };
-          requestAnimationFrame(tick);
-          countIO.unobserve(el);
-        });
-      }, { threshold: 0.5 });
-      counters.forEach((c) => countIO.observe(c));
-
-      // Animate AMS compliance bars on scroll
-      const amsCard = document.querySelector(".bc-ams-card");
-      if (amsCard) {
-        new IntersectionObserver((entries, io) => {
-          if (entries[0].isIntersecting) {
-            amsCard.classList.add("in");
-            io.disconnect();
-          }
-        }, { threshold: 0.35 }).observe(amsCard);
-      }
-
-      // Cursor spotlight on cards
-      document.querySelectorAll(".bc-spot").forEach((card) => {
-        card.addEventListener("pointermove", (e) => {
-          const r = card.getBoundingClientRect();
-          card.style.setProperty("--mx", `${e.clientX - r.left}px`);
-          card.style.setProperty("--my", `${e.clientY - r.top}px`);
-        });
-      });
-
-      // Experience role filter tabs
-      const expTabs = document.querySelectorAll("[data-exp-filter]");
-      const expCards = document.querySelectorAll("[data-exp-role]");
-      expTabs.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const role = btn.dataset.expFilter;
-          expTabs.forEach((b) => b.classList.toggle("active", b === btn));
-          expCards.forEach((card) => {
-            card.classList.toggle("hidden", role !== "all" && card.dataset.expRole !== role);
+          codePanels.forEach(panel => {
+            const active = panel.dataset.codePanel === key;
+            panel.classList.toggle("active", active);
+            panel.hidden = !active;
           });
+          if (codeLang) codeLang.textContent = key === "py" ? "Python / Django" : "Microservices YAML";
         });
       });
+      codePanels.forEach(panel => { panel.hidden = !panel.classList.contains("active"); });
 
-      // Project category filter buttons
-      const filterBtns = document.querySelectorAll("[data-filter]");
-      const projects = document.querySelectorAll(".bc-project[data-cat]");
-      filterBtns.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const cat = btn.dataset.filter;
-          filterBtns.forEach((b) => b.classList.toggle("active", b === btn));
-          projects.forEach((card) => {
-            const match = cat === "all" || card.dataset.cat === cat;
-            card.classList.toggle("is-hidden", !match);
-          });
-        });
-      });
-
-      // Django project preview file switcher (views.py / urls.py / models.py)
-      const djTabs = document.querySelectorAll("[data-dj]");
-      const djPanes = document.querySelectorAll("[data-dj-pane]");
-      djTabs.forEach((tab) => {
+      // Django preview tabs
+      const djTabs = $$("[data-dj]"), djPanes = $$("[data-dj-pane]");
+      djTabs.forEach(tab => {
+        tab.setAttribute("role", "tab");
+        tab.setAttribute("aria-selected", String(tab.classList.contains("active")));
+        tab.setAttribute("tabindex", tab.classList.contains("active") ? "0" : "-1");
         tab.addEventListener("click", () => {
           const key = tab.dataset.dj;
-          djTabs.forEach((t) => t.classList.toggle("active", t === tab));
-          djPanes.forEach((p) => p.classList.toggle("active", p.dataset.djPane === key));
+          setActive(djTabs, tab);
+          djTabs.forEach(t => {
+            const active = t === tab;
+            t.setAttribute("aria-selected", String(active));
+            t.setAttribute("tabindex", active ? "0" : "-1");
+          });
+          djPanes.forEach(pane => {
+            const active = pane.dataset.djPane === key;
+            pane.classList.toggle("active", active);
+            pane.hidden = !active;
+          });
+        });
+      });
+      djPanes.forEach(pane => { pane.hidden = !pane.classList.contains("active"); });
+
+      // Animated statistics with IntersectionObserver fallback
+      const counters = $$("[data-count]");
+      const format = (value, decimals, pad) => decimals > 0 ? value.toFixed(decimals) :
+        (pad ? String(Math.round(value)).padStart(2, "0") : String(Math.round(value)));
+      const countUp = el => {
+        if (el.dataset.counted === "true") return;
+        el.dataset.counted = "true";
+        const endValue = Number.parseFloat(el.dataset.count);
+        const decimals = Number.parseInt(el.dataset.decimals || "0", 10);
+        if (!Number.isFinite(endValue)) return;
+        const pad = decimals === 0 && endValue < 10;
+        if (reduceMotion) { el.textContent = format(endValue, decimals, pad); return; }
+        const start = performance.now(), duration = 1250;
+        const tick = now => {
+          const p = Math.min((now - start) / duration, 1), eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = format(endValue * eased, decimals, pad);
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      };
+      if ("IntersectionObserver" in window) {
+        const countObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+          if (entry.isIntersecting) { countUp(entry.target); countObserver.unobserve(entry.target); }
+        }), { threshold: .45 });
+        counters.forEach(el => countObserver.observe(el));
+      } else counters.forEach(countUp);
+
+      // Compliance bar animation
+      const amsCard = $(".bc-ams-card");
+      if (amsCard) {
+        if ("IntersectionObserver" in window) {
+          const barsObserver = new IntersectionObserver((entries, observer) => {
+            if (entries.some(entry => entry.isIntersecting)) {
+              amsCard.classList.add("in"); observer.disconnect();
+            }
+          }, { threshold: .25 });
+          barsObserver.observe(amsCard);
+        } else amsCard.classList.add("in");
+      }
+
+      // Pointer spotlight
+      $$(".bc-spot").forEach(card => card.addEventListener("pointermove", event => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty("--mx", `${event.clientX - rect.left}px`);
+        card.style.setProperty("--my", `${event.clientY - rect.top}px`);
+      }));
+
+      // Experience filters
+      const expTabs = $$("[data-exp-filter]"), expCards = $$("[data-exp-role]");
+      expTabs.forEach(button => {
+        button.setAttribute("aria-pressed", String(button.classList.contains("active")));
+        button.addEventListener("click", () => {
+          const role = button.dataset.expFilter;
+          setActive(expTabs, button);
+          expTabs.forEach(tab => tab.setAttribute("aria-pressed", String(tab === button)));
+          expCards.forEach(card => {
+            const visible = role === "all" || card.dataset.expRole === role;
+            card.classList.toggle("hidden", !visible); card.hidden = !visible;
+          });
         });
       });
 
-      // Interactive AMS Mobile App audit checklist
-      document.querySelectorAll(".bc-audit-task").forEach((task) => {
+      // Project category filters
+      const filterButtons = $$("[data-filter]"), projects = $$(".bc-project[data-cat]");
+      filterButtons.forEach(button => {
+        button.setAttribute("aria-pressed", String(button.classList.contains("active")));
+        button.addEventListener("click", () => {
+          const category = button.dataset.filter;
+          setActive(filterButtons, button);
+          filterButtons.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+          projects.forEach(card => {
+            const visible = category === "all" || card.dataset.cat === category;
+            card.classList.toggle("is-hidden", !visible); card.hidden = !visible;
+          });
+        });
+      });
+
+      // Clickable audit checklist
+      $$(".bc-audit-task").forEach(task => {
+        task.setAttribute("aria-pressed", String(task.classList.contains("done")));
+        const check = $(".chk", task);
+        if (task.classList.contains("done") && check) check.textContent = "✓";
         task.addEventListener("click", () => {
-          const isDone = task.classList.toggle("done");
-          const chk = task.querySelector(".chk");
-          if (chk) chk.textContent = isDone ? "✓" : "";
+          const done = task.classList.toggle("done");
+          task.setAttribute("aria-pressed", String(done));
+          if (check) check.textContent = done ? "✓" : "";
         });
       });
 
-      // Copy email & phone buttons
-      document.querySelectorAll(".bc-copy[data-copy]").forEach((btn) => {
-        btn.addEventListener("click", async () => {
-          const label = btn.querySelector("span");
-          try {
-            await navigator.clipboard.writeText(btn.dataset.copy);
-            label.textContent = "Copied!";
-          } catch {
-            label.textContent = "Select & copy";
-          }
-          setTimeout(() => (label.textContent = "Copy"), 1800);
-        });
-      });
+      // Clipboard with fallback for non-secure contexts
+      const fallbackCopy = value => {
+        const area = document.createElement("textarea");
+        area.value = value; area.setAttribute("readonly", "");
+        area.style.position = "fixed"; area.style.opacity = "0";
+        document.body.appendChild(area); area.select();
+        let success = false;
+        try { success = document.execCommand("copy"); } catch (_) {}
+        area.remove(); return success;
+      };
+      $$(".bc-copy[data-copy]").forEach(button => button.addEventListener("click", async () => {
+        const label = $("span", button), original = label?.textContent || "Copy";
+        const value = button.dataset.copy || "";
+        let success = false;
+        try {
+          if (navigator.clipboard?.writeText && window.isSecureContext) {
+            await navigator.clipboard.writeText(value); success = true;
+          } else success = fallbackCopy(value);
+        } catch (_) { success = fallbackCopy(value); }
+        if (label) label.textContent = success ? "Copied!" : "Copy manually";
+        window.setTimeout(() => { if (label) label.textContent = original; }, 1800);
+      }));
     })();
   </script>
 </body>
